@@ -242,7 +242,6 @@
         (ok project-id)
     )
 )
-
 ;; Submit carbon offset for verification
 (define-public (submit-offset
     (project-id uint)
