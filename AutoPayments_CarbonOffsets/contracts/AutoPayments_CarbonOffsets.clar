@@ -212,7 +212,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new carbon offset project
 (define-public (register-project
     (project-name (string-ascii 100))
