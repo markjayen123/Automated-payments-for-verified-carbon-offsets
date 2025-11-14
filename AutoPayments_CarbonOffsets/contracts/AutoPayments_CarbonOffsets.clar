@@ -75,7 +75,6 @@
         evidence-hash: (string-ascii 64)
     }
 )
-
 ;; Project milestones for staged payments
 (define-map milestones
     uint
