@@ -474,7 +474,6 @@
         (ok true)
     )
 )
-
 ;; Update price per ton
 (define-public (set-price-per-ton (new-price uint))
     (begin
