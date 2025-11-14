@@ -409,7 +409,6 @@
         (ok true)
     )
 )
-
 ;; Verify and pay milestone
 (define-public (verify-milestone
     (milestone-id uint)
