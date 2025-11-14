@@ -522,7 +522,6 @@
         (ok true)
     )
 )
-
 ;; Withdraw excess funds (owner only)
 (define-public (withdraw-funds (amount uint) (recipient principal))
     (begin
