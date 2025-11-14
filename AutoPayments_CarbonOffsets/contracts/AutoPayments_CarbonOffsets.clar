@@ -276,7 +276,6 @@
         (ok offset-id)
     )
 )
-
 ;; Verify carbon offset (by authorized verifier)
 (define-public (verify-offset
     (offset-id uint)
