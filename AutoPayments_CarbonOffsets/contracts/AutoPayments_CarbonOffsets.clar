@@ -387,7 +387,6 @@
         (ok milestone-id)
     )
 )
-
 ;; Mark milestone as achieved
 (define-public (achieve-milestone
     (milestone-id uint)
