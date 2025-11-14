@@ -59,7 +59,6 @@
         total-payments-received: uint
     }
 )
-
 ;; Carbon offset submissions
 (define-map carbon-offsets
     uint
