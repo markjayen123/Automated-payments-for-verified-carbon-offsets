@@ -440,7 +440,6 @@
         (ok true)
     )
 )
-
 ;; Add or update verifier
 (define-public (authorize-verifier
     (verifier-address principal)
